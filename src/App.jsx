@@ -32,71 +32,182 @@ function App() {
   const platform = formData.platform;
   const language = formData.language;
 
-  const cleanHashtag = productName.replace(/[^a-zA-Z0-9]/g, "");
+  const cleanHashtag = productName.replace(/[^a-zA-Z0-9]/g, "") || "Product";
 
-  const generatedText = `
+  let platformContent = "";
+
+  if (platform === "Etsy-style listing") {
+    platformContent = `
+ETSY-STYLE PRODUCT LISTING
+
 PRODUCT TITLE
 ${productName} | ${tone} ${productType} for ${audience}
 
-SEO PRODUCT DESCRIPTION
-${productName} is a ${productType} created for ${audience}. It is designed to help with ${benefits}, while keeping the message clear, useful and easy to understand.
+SHOP-STYLE DESCRIPTION
+Bring more clarity and personality to your product page with ${productName}. This ${productType} is made for ${audience} and focuses on ${benefits}.
 
-This content is written in a ${tone.toLowerCase()} tone and adapted for ${platform}. You can use it as a starting point for your product page, ad, caption or short-form video script.
+It works well for buyers who want something practical, easy to understand and thoughtfully presented. Use this description as a starting point, then adjust it to match your real product details, materials, size, shipping rules and shop policies.
 
-BULLET POINTS
-• Made for: ${audience}
+KEY FEATURES
 • Product type: ${productType}
+• Made for: ${audience}
 • Main benefits: ${benefits}
 • Tone: ${tone}
-• Suggested platform: ${platform}
-• Language: ${language}
+• Good for: Gift pages, handmade-style listings, small shop products
+
+BUYER-FRIENDLY NOTE
+Please review the full product details before purchasing. Add your real materials, dimensions, care instructions and shipping information before publishing.
+
+ETSY-STYLE TAG IDEAS
+#HandmadeStyle #SmallShop #GiftIdea #ProductListing #${cleanHashtag}
+`;
+  } else if (platform === "Amazon-style listing") {
+    platformContent = `
+AMAZON-STYLE PRODUCT LISTING
+
+PRODUCT TITLE
+${productName} - ${productType} for ${audience} | ${benefits}
+
+SHORT PRODUCT OVERVIEW
+${productName} is a ${productType} designed for ${audience}. It helps customers understand ${benefits} in a clear and simple way.
+
+FEATURE BULLETS
+• CLEAR USE CASE: Built for ${audience}
+• MAIN BENEFITS: Focused on ${benefits}
+• PRODUCT TYPE: ${productType}
+• EASY TO UNDERSTAND: Written in a ${tone.toLowerCase()} tone
+• READY TO ADAPT: Add real specs, dimensions, materials and product details before publishing
 
 SHORT AD COPY
-Make your product easier to understand with ${productName}. A ${productType} designed for ${audience}, focused on ${benefits}. Clear, simple and ready to adapt to your brand.
+Make your product easier to understand with ${productName}. A clear ${productType} option for ${audience}.
 
-INSTAGRAM CAPTION
+BUYER TRUST NOTE
+Do not add claims that are not true. Avoid fake reviews, exaggerated promises or unsupported results.
+`;
+  } else if (platform === "Instagram") {
+    platformContent = `
+INSTAGRAM CONTENT PACK
+
+CAPTION
 Meet ${productName} ✨
 
-A ${productType} made for ${audience}. Perfect if you are looking for ${benefits}.
+A ${productType} made for ${audience}.
 
-Simple, useful and easy to fit into your everyday needs.
+If you are looking for ${benefits}, this could be a simple option to check out.
 
-Tap to learn more or save this for later.
+Save this post, share it with someone who might like it, or tap to learn more.
 
-TIKTOK / REELS / SHORTS SCRIPT
-Hook:
-Looking for a better ${productType}?
+SHORT AD COPY
+Simple. Useful. Made for ${audience}.
 
-Scene 1:
-Show ${productName} clearly in good lighting.
+${productName} helps highlight ${benefits} in a clear way.
 
-Scene 2:
-Point out who it is for:
-"${audience}"
+STORY IDEAS
+1. Show the product close-up.
+2. Show the main benefit in one sentence.
+3. Ask a simple poll: "Would you use this?"
+4. Add a link or CTA.
 
-Scene 3:
-Show or explain the main benefits:
-"${benefits}"
-
-Scene 4:
-End with a simple call to action:
-"Check out ${productName} and see if it is right for you."
-
-HOOK IDEAS
-1. "This ${productType} was made for people who want ${benefits}."
-2. "If you are looking for a simple ${productType}, this might help."
-3. "Here is why ${productName} could be useful for ${audience}."
-4. "A quick look at ${productName} and what makes it different."
-5. "Need ${benefits}? Take a look at this."
-
-CALL TO ACTION
-Check out ${productName} today and see if it fits your needs.
+CTA OPTIONS
+• Tap to learn more
+• Save this for later
+• Check the product details
+• Message us with your questions
 
 HASHTAGS
-#OnlineSelling #SmallBusiness #ProductListing #ShopNow #${cleanHashtag || "Product"}
+#InstagramSeller #SmallBusiness #ProductPost #ShopOnline #${cleanHashtag}
+`;
+  } else if (platform === "TikTok / Reels / Shorts") {
+    platformContent = `
+SHORT VIDEO SCRIPT PACK
 
-SAFETY NOTE
-Review and adapt this content before publishing. Avoid false claims, fake reviews, misleading promises or guaranteed results.
+VIDEO IDEA
+Create a short product video showing ${productName} clearly and explaining why it is useful for ${audience}.
+
+HOOK OPTIONS
+1. "Looking for a better ${productType}?"
+2. "This is for anyone who wants ${benefits}."
+3. "Here is a quick look at ${productName}."
+4. "If you are ${audience}, this might help."
+5. "Simple product, clear benefit."
+
+SCRIPT
+Scene 1:
+Show ${productName} in good lighting.
+
+Text on screen:
+"${productType} for ${audience}"
+
+Scene 2:
+Show the product being used or displayed.
+
+Voice/Text:
+"It is designed to help with ${benefits}."
+
+Scene 3:
+Zoom in on the most important detail.
+
+Voice/Text:
+"Simple, clear and easy to understand."
+
+Scene 4:
+End with a soft CTA.
+
+Voice/Text:
+"Check out ${productName} and see if it fits your needs."
+
+CTA OPTIONS
+• Check the product details
+• Save this idea
+• Follow for more product finds
+• Tap to learn more
+
+HASHTAGS
+#TikTokShop #ProductVideo #SmallBusiness #OnlineSelling #${cleanHashtag}
+`;
+  } else {
+    platformContent = `
+ONLINE STORE CONTENT PACK
+
+PRODUCT TITLE
+${productName} | ${tone} ${productType} for ${audience}
+
+PRODUCT DESCRIPTION
+${productName} is a ${productType} created for ${audience}. It is designed to make the product value clear by focusing on ${benefits}.
+
+This description uses a ${tone.toLowerCase()} tone and can be adapted for your online store, landing page or product page.
+
+KEY BENEFITS
+• Made for ${audience}
+• Focused on ${benefits}
+• Clear product positioning
+• Easy to adapt for your brand
+• Suitable for product pages and basic ads
+
+SHORT AD COPY
+Present ${productName} in a clear and professional way. A ${productType} designed for ${audience}, with a focus on ${benefits}.
+
+CTA
+Check out ${productName} and see if it is the right fit for you.
+
+HASHTAGS
+#OnlineStore #ProductPage #SmallBusiness #Ecommerce #${cleanHashtag}
+`;
+  }
+
+  const generatedText = `
+SELLSCRIPT AI CONTENT PACK
+
+LANGUAGE
+${language}
+
+SELECTED PLATFORM
+${platform}
+
+${platformContent}
+
+GENERAL SAFETY NOTE
+Review and adapt this content before publishing. Do not use false claims, fake reviews, misleading promises, unauthorized brand names, or guaranteed-result language.
 `;
 
   setResult(generatedText.trim());
