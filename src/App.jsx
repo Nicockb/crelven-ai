@@ -232,7 +232,31 @@ Review and adapt this content before publishing. Do not use false claims, fake r
           publishing.
         </p>
       </section>
+<section className="info-grid">
+  <div className="info-card">
+    <h3>For online sellers</h3>
+    <p>
+      Built for small businesses, creators and product sellers who need
+      clear sales content faster.
+    </p>
+  </div>
 
+  <div className="info-card">
+    <h3>Ready-to-use content</h3>
+    <p>
+      Generate product descriptions, ad copy, hooks, captions and short
+      video scripts from simple product details.
+    </p>
+  </div>
+
+  <div className="info-card">
+    <h3>Responsible AI use</h3>
+    <p>
+      Use the content as a starting point. Review it before publishing and
+      avoid false or misleading claims.
+    </p>
+  </div>
+</section>
       <section className="layout">
         <div className="card">
           <h2>Product details</h2>
