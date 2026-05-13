@@ -24,47 +24,83 @@ function App() {
   }
 
   function generateContent() {
-    const productName = formData.productName || "Your product";
-    const productType = formData.productType || "product";
-    const benefits = formData.benefits || "useful benefits";
-    const audience = formData.audience || "your ideal customers";
-    const tone = formData.tone;
-    const platform = formData.platform;
-    const language = formData.language;
+  const productName = formData.productName.trim() || "Your product";
+  const productType = formData.productType.trim() || "product";
+  const benefits = formData.benefits.trim() || "useful benefits";
+  const audience = formData.audience.trim() || "your ideal customers";
+  const tone = formData.tone;
+  const platform = formData.platform;
+  const language = formData.language;
 
-    const generatedText = `
+  const cleanHashtag = productName.replace(/[^a-zA-Z0-9]/g, "");
+
+  const generatedText = `
 PRODUCT TITLE
-${productName} - ${tone} ${productType} for ${audience}
+${productName} | ${tone} ${productType} for ${audience}
 
 SEO PRODUCT DESCRIPTION
-Introducing ${productName}, a ${productType} designed for ${audience}. It helps with ${benefits}. This listing is written in a ${tone.toLowerCase()} tone and prepared for ${platform}.
+${productName} is a ${productType} created for ${audience}. It is designed to help with ${benefits}, while keeping the message clear, useful and easy to understand.
+
+This content is written in a ${tone.toLowerCase()} tone and adapted for ${platform}. You can use it as a starting point for your product page, ad, caption or short-form video script.
 
 BULLET POINTS
-• Designed for ${audience}
-• Highlights: ${benefits}
-• Easy to understand and ready to adapt
-• Written for ${platform}
-• Created in ${language}
+• Made for: ${audience}
+• Product type: ${productType}
+• Main benefits: ${benefits}
+• Tone: ${tone}
+• Suggested platform: ${platform}
+• Language: ${language}
 
 SHORT AD COPY
-Looking for a better ${productType}? Try ${productName}. Built for ${audience}, it helps you with ${benefits}. Discover it today.
+Make your product easier to understand with ${productName}. A ${productType} designed for ${audience}, focused on ${benefits}. Clear, simple and ready to adapt to your brand.
 
-SHORT VIDEO SCRIPT
-Hook: Need a better way to improve ${benefits}?
-Scene 1: Show the product clearly.
-Scene 2: Explain who it is for: ${audience}.
-Scene 3: Show the main benefit.
-CTA: Check out ${productName} today.
+INSTAGRAM CAPTION
+Meet ${productName} ✨
+
+A ${productType} made for ${audience}. Perfect if you are looking for ${benefits}.
+
+Simple, useful and easy to fit into your everyday needs.
+
+Tap to learn more or save this for later.
+
+TIKTOK / REELS / SHORTS SCRIPT
+Hook:
+Looking for a better ${productType}?
+
+Scene 1:
+Show ${productName} clearly in good lighting.
+
+Scene 2:
+Point out who it is for:
+"${audience}"
+
+Scene 3:
+Show or explain the main benefits:
+"${benefits}"
+
+Scene 4:
+End with a simple call to action:
+"Check out ${productName} and see if it is right for you."
+
+HOOK IDEAS
+1. "This ${productType} was made for people who want ${benefits}."
+2. "If you are looking for a simple ${productType}, this might help."
+3. "Here is why ${productName} could be useful for ${audience}."
+4. "A quick look at ${productName} and what makes it different."
+5. "Need ${benefits}? Take a look at this."
 
 CALL TO ACTION
-Shop ${productName} today and see if it is the right fit for you.
+Check out ${productName} today and see if it fits your needs.
 
 HASHTAGS
-#OnlineSelling #SmallBusiness #ProductListing #ShopNow #${productName.replaceAll(" ", "")}
+#OnlineSelling #SmallBusiness #ProductListing #ShopNow #${cleanHashtag || "Product"}
+
+SAFETY NOTE
+Review and adapt this content before publishing. Avoid false claims, fake reviews, misleading promises or guaranteed results.
 `;
 
-    setResult(generatedText.trim());
-  }
+  setResult(generatedText.trim());
+}
 
   function copyResult() {
     navigator.clipboard.writeText(result);
