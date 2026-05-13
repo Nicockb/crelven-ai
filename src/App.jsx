@@ -196,7 +196,7 @@ HASHTAGS
   }
 
   const generatedText = `
-SELLSCRIPT AI CONTENT PACK
+CRELVEN AI CONTENT PACK
 
 LANGUAGE
 ${language}
@@ -222,11 +222,10 @@ Review and adapt this content before publishing. Do not use false claims, fake r
     <main className="app">
       <section className="hero">
         <p className="badge">AI sales content assistant</p>
-        <h1>SellScript AI</h1>
+        <h1>Crelven AI</h1>
         <p className="subtitle">
-          Create product listings, ad copy and short video scripts faster for
-          your online products.
-        </p>
+  Create sales-ready content for online products faster.
+</p>
         <p className="disclaimer">
           No guaranteed sales. Always review and adapt the content before
           publishing.
