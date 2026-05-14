@@ -252,4 +252,21 @@ pre {
 
 .secondary-button:hover {
   background: rgba(148, 163, 184, 0.22);
+}.form-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ghost-button {
+  background: transparent;
+  color: #94a3b8;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  padding: 10px 14px;
+  font-size: 14px;
+}
+
+.ghost-button:hover {
+  background: rgba(148, 163, 184, 0.1);
+  color: #e2e8f0;
 }

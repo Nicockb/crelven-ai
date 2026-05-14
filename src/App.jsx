@@ -35,6 +35,19 @@ function loadExample() {
 
   setResult("");
 }
+function clearForm() {
+  setFormData({
+    productName: "",
+    productType: "",
+    benefits: "",
+    audience: "",
+    tone: "Professional",
+    platform: "Online store",
+    language: "English",
+  });
+
+  setResult("");
+}
   function generateContent() {
   const productName = formData.productName.trim() || "Your product";
   const productType = formData.productType.trim() || "product";
@@ -276,12 +289,19 @@ Review and adapt this content before publishing. Do not use false claims, fake r
 </section>
       <section className="layout">
         <div className="card">
-  <div className="form-header">
-    <h2>Product details</h2>
+<div className="form-header">
+  <h2>Product details</h2>
+
+  <div className="form-actions">
     <button className="secondary-button" onClick={loadExample}>
       Use example
     </button>
+
+    <button className="ghost-button" onClick={clearForm}>
+      Clear
+    </button>
   </div>
+</div>
 
           <label>
             Product name
