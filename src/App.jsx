@@ -287,6 +287,37 @@ Review and adapt this content before publishing. Do not use false claims, fake r
   publishing. Do not use it for false claims, fake reviews, spam, misleading
   promises or guaranteed-result language.
 </section>
+<section className="how-it-works">
+  <h2>How it works</h2>
+
+  <div className="steps-grid">
+    <div className="step-card">
+      <span>1</span>
+      <h3>Add your product details</h3>
+      <p>
+        Enter the product name, type, benefits, audience and tone of voice.
+      </p>
+    </div>
+
+    <div className="step-card">
+      <span>2</span>
+      <h3>Choose a platform</h3>
+      <p>
+        Select where you want to use the content, such as an online store,
+        Instagram or short-form video.
+      </p>
+    </div>
+
+    <div className="step-card">
+      <span>3</span>
+      <h3>Generate and copy</h3>
+      <p>
+        Create a sales content pack and copy it into your product page, ad or
+        post.
+      </p>
+    </div>
+  </div>
+</section>
       <section className="layout">
         <div className="card">
 <div className="form-header">
