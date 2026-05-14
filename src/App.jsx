@@ -431,6 +431,13 @@ Review and adapt this content before publishing. Do not use false claims, fake r
           )}
         </div>
       </section>
+      <section className="final-cta">
+  <h2>Start creating product content faster</h2>
+  <p>
+    Use Crelven AI as a starting point for product pages, ads, captions and
+    short video scripts. Review everything before publishing.
+  </p>
+</section>
     </main>
   );
 }
