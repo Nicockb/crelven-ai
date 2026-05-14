@@ -216,4 +216,18 @@ pre {
   .info-grid {
     grid-template-columns: 1fr;
   }
+}.trust-note {
+  max-width: 1180px;
+  margin: 0 auto 24px;
+  border: 1px solid rgba(251, 191, 36, 0.25);
+  border-radius: 18px;
+  padding: 16px 18px;
+  background: rgba(251, 191, 36, 0.08);
+  color: #fde68a;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.trust-note strong {
+  color: #facc15;
 }

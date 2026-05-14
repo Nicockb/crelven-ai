@@ -256,6 +256,12 @@ Review and adapt this content before publishing. Do not use false claims, fake r
     </p>
   </div>
 </section>
+<section className="trust-note">
+  <strong>Responsible content creation:</strong> Crelven AI helps you draft
+  sales content faster, but you should always review and adapt the output before
+  publishing. Do not use it for false claims, fake reviews, spam, misleading
+  promises or guaranteed-result language.
+</section>
       <section className="layout">
         <div className="card">
           <h2>Product details</h2>
