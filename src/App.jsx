@@ -22,7 +22,19 @@ function App() {
       [name]: value,
     });
   }
+function loadExample() {
+  setFormData({
+    productName: "Handmade leather wallet",
+    productType: "Minimalist wallet",
+    benefits: "durable, elegant, compact, gift-ready",
+    audience: "men who want a clean everyday wallet",
+    tone: "Professional",
+    platform: "Online store",
+    language: "English",
+  });
 
+  setResult("");
+}
   function generateContent() {
   const productName = formData.productName.trim() || "Your product";
   const productType = formData.productType.trim() || "product";
@@ -264,7 +276,12 @@ Review and adapt this content before publishing. Do not use false claims, fake r
 </section>
       <section className="layout">
         <div className="card">
-          <h2>Product details</h2>
+  <div className="form-header">
+    <h2>Product details</h2>
+    <button className="secondary-button" onClick={loadExample}>
+      Use example
+    </button>
+  </div>
 
           <label>
             Product name

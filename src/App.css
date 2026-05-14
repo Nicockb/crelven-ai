@@ -230,4 +230,26 @@ pre {
 
 .trust-note strong {
   color: #facc15;
+}.form-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.form-header h2 {
+  margin: 0;
+}
+
+.secondary-button {
+  background: rgba(148, 163, 184, 0.14);
+  color: #e2e8f0;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  padding: 10px 14px;
+  font-size: 14px;
+}
+
+.secondary-button:hover {
+  background: rgba(148, 163, 184, 0.22);
 }
