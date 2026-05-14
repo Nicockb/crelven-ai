@@ -349,4 +349,16 @@ pre {
   color: #cbd5e1;
   line-height: 1.7;
   font-size: 16px;
+}.footer {
+  max-width: 1180px;
+  margin: 28px auto 0;
+  padding: 20px 0 0;
+  border-top: 1px solid rgba(148, 163, 184, 0.18);
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.footer p {
+  margin: 6px 0;
 }

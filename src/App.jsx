@@ -438,6 +438,12 @@ Review and adapt this content before publishing. Do not use false claims, fake r
     short video scripts. Review everything before publishing.
   </p>
 </section>
+<footer className="footer">
+  <p>© 2026 Crelven AI. Built for responsible product content creation.</p>
+  <p>
+    No guaranteed sales. Review all generated content before publishing.
+  </p>
+</footer>
     </main>
   );
 }
